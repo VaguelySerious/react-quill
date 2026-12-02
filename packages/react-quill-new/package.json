@@ -28,6 +28,7 @@
     "build:lib": "tsup --config tsup.config.ts",
     "build:dist": "rollup -c rollup.config.mjs",
     "build:css": "node ./scripts/copy-quill-css.mjs",
+    "prepack": "node ./scripts/copy-readme.mjs",
     "dev": "tsup --config tsup.config.ts --watch",
     "dev:dist": "rollup -c rollup.config.mjs --watch",
     "test": "vitest run --config vitest.config.ts",

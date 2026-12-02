@@ -21,3 +21,6 @@ lib
 
 # Turbo artifacts
 .turbo
+
+# Copied from the repo root at pack time (see packages/react-quill-new/scripts/copy-readme.mjs)
+packages/react-quill-new/README.md
