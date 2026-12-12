@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.8.4
+
+### Patch Changes
+
+- [`97e4da2`](https://github.com/VaguelySerious/react-quill/commit/97e4da27cb7faac927a0dc648355beb3a4ad973f) Thanks [@VaguelySerious](https://github.com/VaguelySerious)! - Publish the full repository README to npm instead of a stub.
+
 ## 3.8.3
 
 ### Patch Changes
